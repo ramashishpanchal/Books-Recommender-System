@@ -117,11 +117,11 @@ curl "http://127.0.0.1:8000/recommend?book_title=The%20Hobbit"
     "The Lion, the Witch and the Wardrobe"
   ]
 }
-
-
+```
 
 
 ### Docker image
+```
 
 https://hub.docker.com/r/ramashishpanchal/recommend_books
 ```
