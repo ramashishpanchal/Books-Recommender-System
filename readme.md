@@ -119,7 +119,9 @@ curl "http://127.0.0.1:8000/recommend?book_title=The%20Hobbit"
 }
 
 
-## Docker image
+
+
+### Docker image
 
 https://hub.docker.com/r/ramashishpanchal/recommend_books
 ```
